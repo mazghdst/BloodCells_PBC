@@ -87,7 +87,8 @@ The dataset analysis highlights:
 ## 🚀 How to run
 
 ```bash
-jupyter notebook #install requirements are in the notebooks
+pip install -r requirements.txt  # optional (dependencies also documented in notebooks)
+jupyter notebook
 
 
 
